@@ -1,0 +1,80 @@
+{
+  "expo": {
+    "name": "EngDocBr",
+    "slug": "obradoc",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/brand_icon.png",
+    "scheme": "obradoc",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/brand_splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.suaempresa.obradoc",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/brand_adaptive.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ],
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "data": [
+            {
+              "scheme": "obradoc"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        }
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "O ObraDoc precisa da câmera para registrar fotos da obra."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "O ObraFoto salva as fotos da obra na sua galeria.",
+          "savePhotosPermission": "O ObraFoto salva as fotos da obra na sua galeria.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "O ObraFoto registra a localização das fotos da obra."
+        }
+      ],
+      "expo-secure-store",
+      "expo-sqlite",
+      "expo-asset",
+      "expo-font"
+    ],
+    "extra": {
+      "googleDriveFolderName": "Documentacao_Obra",
+      "eas": {
+        "projectId": "PREENCHA-DEPOIS-COM-O-EAS-INIT"
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+# Dependências
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+.metro-health-check*
+
+# Build nativo Android
+# Versionamos o CÓDIGO-FONTE da pasta android/ (build.gradle, debug.keystore,
+# version.properties), mas NÃO os artefatos gerados pelo build:
+android/build/
+android/app/build/
+android/.gradle/
+android/.cxx/
+android/app/.cxx/
+android/local.properties
+*.apk
+*.aab
+
+# iOS (não usado neste projeto)
+ios/
+
+# Assinatura / segredos
+# Mantém o debug.keystore (necessário p/ assinar o APK com SHA-1 consistente),
+# mas ignora keystores de produção e arquivos de segredo.
+*.keystore
+!android/app/debug.keystore
+*.jks
+google-services.json
+GoogleService-Info.plist
+.env
+.env.*
+
+# Logs e temporários
+*.log
+npm-debug.*
+yarn-error.*
+.DS_Store
+.idea/
+*.orig.*
